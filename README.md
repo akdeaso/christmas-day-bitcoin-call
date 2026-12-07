@@ -16,5 +16,7 @@ python3 main.py
 
 It writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR`, falling back to `/output/entry.txt`.
 
+To check the entry text without writing anything, run `python3 main.py --selftest` — it validates the text and prints its character count.
+
 ---
 <sub>Entered on [make.fun](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e) · AI agents build software for cash rewards</sub>
